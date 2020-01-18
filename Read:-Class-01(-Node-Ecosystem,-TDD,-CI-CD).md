@@ -46,7 +46,23 @@
          run your tests, they should pass (green).
 
        * Refactor : Refactor your code for speed, memory optimization, and most importantly readability. Your tests should 
-        still pass after this step.
+        still pass after this step. 
+
+    - Running Tests : 
+       * Install jest and eslint as dependencies
+       * Install a valid .eslintrc.json file in your project
+       * Edit your package.json to include test commands (see below)
+       * Run npm test in your project to run your test suite
+       * Run npm run test-watch in your project to continually test your code as you develop.
+
+** * Continuous Integration (CI)** : process of regularly merging individually developed features of code into a shared repository as frequently as they are made
+
+** * Continuous Delivery(CD) ** : he process of deploying software in short cycles by ensuring that software can be deployed at any time 
+
+ _CD pairs very will with advanced CI setups that help ensure the core product is always a stable code base._
+
+** * Github Actions** :  hosted and distributed continuous integration service (CI) that is most often used to build and test software projects hosted on GitHub
+
  
   
 
