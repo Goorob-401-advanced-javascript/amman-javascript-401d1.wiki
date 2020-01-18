@@ -24,7 +24,7 @@
 
           * MINOR :  when we add functionality in a backwards-compatible manner, or a PATCH version when we make backwards-compatible bug fixes.
 
- * ** CommonJS modules** : 
+ * **CommonJS modules** : 
 
    - These modules enables developers with the ability to organize their code into small files that define specific 
      functionality that help to built large and scalable application
@@ -33,7 +33,7 @@
     require function
    - require : function expects a relative or absolute path to the module being imported .
 
-* ** Test Driven Development (TDD)** : methodology for writing code,expects developers to create small and testable features
+* **Test Driven Development (TDD)** : methodology for writing code,expects developers to create small and testable features
 
    - advantages : speed up development time ,validate the integrity of new code , help developers understand their goals.
 
@@ -56,13 +56,13 @@
          * Run npm test in your project to run your test suite
          * Run npm run test-watch in your project to continually test your code as you develop.
 
-* ** Continuous Integration (CI)** : process of regularly merging individually developed features of code into a shared repository as frequently as they are made
+* **Continuous Integration (CI)** : process of regularly merging individually developed features of code into a shared repository as frequently as they are made
 
-* ** Continuous Delivery(CD) ** : he process of deploying software in short cycles by ensuring that software can be deployed at any time 
+* **Continuous Delivery(CD) ** : he process of deploying software in short cycles by ensuring that software can be deployed at any time 
 
  _CD pairs very will with advanced CI setups that help ensure the core product is always a stable code base._
 
-* ** Github Actions** :  hosted and distributed continuous integration service (CI) that is most often used to build and test software projects hosted on GitHub
+* **Github Actions** :  hosted and distributed continuous integration service (CI) that is most often used to build and test software projects hosted on GitHub
 
  
   
