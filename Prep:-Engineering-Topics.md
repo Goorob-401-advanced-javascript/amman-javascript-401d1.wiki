@@ -34,5 +34,7 @@ to solve any programming problems we may use that way which depends in keep tryi
 Understanding it  , Plan your solution , you have a big problem so break it into sub-problems , facing a whammy so go step by step through your solution trying to find where you went wrong then at the end always  practice If you want to be a good problem-solver, solve a lot of problems . 
 
 Quality in Healthcare : 
+
+
 Five Whys and Five Hows : The five whys are used for drilling down into a problem and the five hows are used to develop the details of a solution to a problem , Both are designed to bring clarity and refinement to a problem statement or a potential solution and get to the root cause or root solution . 
 
