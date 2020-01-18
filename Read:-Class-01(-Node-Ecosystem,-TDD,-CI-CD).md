@@ -26,7 +26,28 @@
 
 ** * CommonJS modules** : 
 
+   - These modules enables developers with the ability to organize their code into small files that define specific 
+     functionality that help to built large and scalable application
+   
+   - module.exports :anything that is assigned to module.exports can be accessible to another module through invoking the 
+    require function
+   - require : function expects a relative or absolute path to the module being imported .
 
+** * Test Driven Development (TDD)** : methodology for writing code,expects developers to create small and testable features
+
+   - advantages : speed up development time ,validate the integrity of new code , help developers understand their goals.
+
+   - TDD is broken down into three steps : 
+
+       * Red : Write tests that will run your code and check for expected behaviors. At this point, if you run your tests, 
+         they should fail (red).
+
+       * Green : Write code to pass the specifications of your tests, without making it perfect. If you succeed, when you 
+         run your tests, they should pass (green).
+
+       * Refactor : Refactor your code for speed, memory optimization, and most importantly readability. Your tests should 
+        still pass after this step.
+ 
   
 
 
