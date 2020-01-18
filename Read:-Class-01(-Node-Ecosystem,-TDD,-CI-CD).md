@@ -58,7 +58,7 @@
 
 * **Continuous Integration (CI)** : process of regularly merging individually developed features of code into a shared repository as frequently as they are made
 
-* **Continuous Delivery(CD) ** : he process of deploying software in short cycles by ensuring that software can be deployed at any time 
+* **Continuous Delivery(CD) ** : the process of deploying software in short cycles by ensuring that software can be deployed at any time 
 
  _CD pairs very will with advanced CI setups that help ensure the core product is always a stable code base._
 
