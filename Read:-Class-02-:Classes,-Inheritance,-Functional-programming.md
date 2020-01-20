@@ -16,7 +16,11 @@
       - Higher order functions : a function that operates on other functions. They can take in a function as input, or 
         return one as output. Examples: map, filter, reduce
   
-* **Objects and Inheritance :** 
+* **Objects and Inheritance :**  when methods or properties are attached to object’s prototype they become available for 
+     use on that object and its descendants
+   * use class and extends keywords internally JavaScript will still use prototype-based inheritance.
+       - `function()` becomes `class {}`
+       -  `call() `becomes extends
 
 
 
