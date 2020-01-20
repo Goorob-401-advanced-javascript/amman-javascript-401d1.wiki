@@ -25,7 +25,12 @@
 
  * **Errors :** we can also define our own errors in our programs. Error logs are kept in order to fix bugs in 
      productions. Writing good error messages is critical for finding and fixing bugs in deployed applications
-   * Writing Good Error Messages
+   * Writing Good Error Messages :
+     - a timestamp so that a timeline of the error can be made
+     - a message about the problem that occurred
+     - a message about the cause of the problem
+     - a consistent format (so that it can be parsed and searched)
+     - a severity level (low, med high) or (0 - 10)
 
 
 
