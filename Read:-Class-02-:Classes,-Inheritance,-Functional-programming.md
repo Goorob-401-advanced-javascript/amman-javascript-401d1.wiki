@@ -8,9 +8,21 @@
       - procedural : modeling your solution as sequential 
 
       - Object Oriented : modeling your solution as communicating objects
-
+    
       - Pure functions : pure because it always returns the same result if the same values are passed into also it 
-         doesn’t modify values outside of ts scope, can never mutate data, produce no side effects and can be easily reused
- 
-       
+         doesn’t modify values outside of ts scope, can never mutate data, produce no side effects and can be easily 
+         reused
+
+      - Higher order functions : a function that operates on other functions. They can take in a function as input, or 
+        return one as output. Examples: map, filter, reduce
+  
+* **Objects and Inheritance :** 
+
+
+
+
+
+
+
+
         
