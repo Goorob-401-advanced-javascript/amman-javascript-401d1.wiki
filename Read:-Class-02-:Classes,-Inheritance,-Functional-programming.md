@@ -18,10 +18,14 @@
   
 * **Objects and Inheritance :**  when methods or properties are attached to object’s prototype they become available for 
      use on that object and its descendants
+
    * use class and extends keywords internally JavaScript will still use prototype-based inheritance.
        - `function()` becomes `class {}`
        -  `call() `becomes extends
 
+ * **Errors :** we can also define our own errors in our programs. Error logs are kept in order to fix bugs in 
+     productions. Writing good error messages is critical for finding and fixing bugs in deployed applications
+   * Writing Good Error Messages
 
 
 
