@@ -33,7 +33,8 @@
      - a severity level (low, med high) or (0 - 10)
    * Handling Thrown Errors :  a useful feature of the language that force developers to use a function correctly the idea 
     is that the sooner the code fails, the sooner a developer will find bugs and fix them
-     programs like servers need a way to continue running in spite of bugs in the code. Javascript has 
+
+     Programs like servers need a way to continue running in spite of bugs in the code so Javascript has 
      a `try {} catch (error) {}` syntax for handling this.
 
 
