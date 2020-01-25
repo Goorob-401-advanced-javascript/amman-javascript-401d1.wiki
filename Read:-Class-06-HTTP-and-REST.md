@@ -10,3 +10,13 @@
        a semicolon
     - The header section of the request is terminated with an empty line. An optional body follows the header section .
  * HTTP Response : 
+   - The first line of the response contains the HTTP VERSION, STATUS CODE, and STATUS MESSAGE
+   - The following lines are the request headers and are formatted exactly the same way as the request headers
+   - The header section of the request is terminated with an empty line. An optional body follows the header section. 
+ * REST :
+   - REST is acronym for REpresentational State Transfer 
+   - Rest uses a common set of methods (called “verbs”) to operate on the state of a resource (“noun”), generally using 
+     HTTP as the transfer protocol.
+   - A “RESTful Endpoint” is a URI that identifies the resource. When addressed with a proper method, you are able to 
+      effect state. In normal terms, this means “Performing CRUD operations over HTTP”
+   - REST Documentation (Swagger) :The standard for documenting REST APIs is with a “live” documentation system: Open API (formerly “Swagger”) 
