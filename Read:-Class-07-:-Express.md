@@ -16,3 +16,12 @@
      - Sends Headers
      - Cookies
      - Status Codes
+ * A series of functions that the request “goes through”
+ * Each function receives request, response and next as parameters
+ * Types of middleware: Application and Route
+ * Application Middleware
+ * Error Handling
+ * Bringing in other routes
+ * Applies Defaults
+ * JSON, Body and Form Parsing
+ * Runs on every request
