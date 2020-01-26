@@ -16,6 +16,7 @@
      - Sends Headers
      - Cookies
      - Status Codes
+  * Express Middleware
  * A series of functions that the request “goes through”
  * Each function receives request, response and next as parameters
  * Types of middleware: Application and Route
